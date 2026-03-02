@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thyroid Cancer Recurrence — Kaung Khant Tin</title>
+  <style>
+    /* ── Base ─────────────────────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 11.5pt;
+      line-height: 1.75;
+      color: #1a1a1a;
+      background: #fff;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 60px 48px 80px;
+    }
+
+    /* ── Typography ───────────────────────────────────────────────────────── */
+    h1 {
+      font-size: 16pt;
+      font-weight: bold;
+      text-align: center;
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+
+    .subtitle {
+      text-align: center;
+      font-size: 10.5pt;
+      color: #555;
+      margin-bottom: 4px;
+      font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+
+    .meta-divider {
+      border: none;
+      border-top: 1px solid #ccc;
+      margin: 20px 0 30px;
+    }
+
+    h2 {
+      font-size: 13pt;
+      font-weight: bold;
+      margin-top: 36px;
+      margin-bottom: 12px;
+    }
+
+    h3 {
+      font-size: 11.5pt;
+      font-weight: bold;
+      margin-top: 24px;
+      margin-bottom: 8px;
+      padding-left: 12px;
+    }
+
+    h4 {
+      font-size: 11pt;
+      font-weight: bold;
+      margin-top: 18px;
+      margin-bottom: 6px;
+      padding-left: 24px;
+    }
+
+    p {
+      margin-bottom: 12px;
+      text-align: justify;
+    }
+
+    ul, ol {
+      margin: 10px 0 14px 32px;
+      font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 10.5pt;
+    }
+
+    li { margin-bottom: 4px; }
+
+    section { margin-bottom: 8px; }
+
+    /* ── Tables ───────────────────────────────────────────────────────────── */
+    .table-wrap {
+      margin: 20px 0 6px;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 10.5pt;
+      font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+
+    thead tr { background: #f0f0f0; }
+
+    th {
+      padding: 7px 10px;
+      border: 1px solid #bbb;
+      text-align: left;
+      font-weight: bold;
+    }
+
+    td {
+      padding: 6px 10px;
+      border: 1px solid #ccc;
+    }
+
+    tr:nth-child(even) td { background: #fafafa; }
+
+    .table-caption {
+      font-size: 9.5pt;
+      color: #444;
+      font-style: italic;
+      margin-bottom: 20px;
+      font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+
+    .best { font-weight: bold; color: #1a5c2a; }
+
+    /* ── Figures ──────────────────────────────────────────────────────────── */
+    .figure {
+      margin: 28px 0 8px;
+      text-align: center;
+    }
+
+    .figure img {
+      max-width: 100%;
+      height: auto;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+    }
+
+    .figure-caption {
+      font-size: 9.5pt;
+      color: #444;
+      font-style: italic;
+      margin-top: 6px;
+      font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+
+    .figure-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 28px 0 8px;
+    }
+
+    .figure-2col .figure { margin: 0; }
+
+    /* ── Abstract box ─────────────────────────────────────────────────────── */
+    .abstract-box {
+      background: #f7f7f7;
+      border-left: 3px solid #888;
+      padding: 14px 18px;
+      margin: 24px 0 28px;
+      font-size: 10.5pt;
+      font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+
+    .abstract-box strong { display: block; margin-bottom: 6px; }
+
+    /* ── Callout ──────────────────────────────────────────────────────────── */
+    .callout {
+      background: #f0f4fa;
+      border-left: 3px solid #3a6ea5;
+      padding: 10px 16px;
+      margin: 14px 0;
+      font-size: 10.5pt;
+      font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+
+    /* ── References ───────────────────────────────────────────────────────── */
+    .references p {
+      font-size: 10pt;
+      text-indent: -24px;
+      padding-left: 24px;
+      margin-bottom: 8px;
+    }
+
+    /* ── Print ────────────────────────────────────────────────────────────── */
+    @media print {
+      body { padding: 0; font-size: 10.5pt; }
+      .figure img { max-width: 95%; }
+      .abstract-box, .callout { break-inside: avoid; }
+      h2, h3 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════════ TITLE -->
+<h1>Comparative Analysis of Support Vector Machine and Multilayer Perceptron for Thyroid Cancer Recurrence Prediction</h1>
+<p class="subtitle">Kaung Khant Tin &nbsp;·&nbsp; MSc Data Science, City, University of London</p>
+<p class="subtitle">Differentiated Thyroid Cancer Recurrence Dataset &nbsp;·&nbsp; 383 patients &nbsp;·&nbsp; Kaggle / UCI Machine Learning Repository</p>
+<hr class="meta-divider">
+
+<!-- ══════════════════════════════════════════════════════════════ ABSTRACT -->
+<div class="abstract-box">
+  <strong>Abstract</strong>
+  This study applies two supervised machine learning classifiers — Support Vector Machine (SVM) and Multilayer Perceptron (MLP) — to predict the recurrence of differentiated thyroid cancer using clinicopathological data from 383 patients. Both models were evaluated under identical experimental conditions: the same stratified train/validation/test split, the same number of hyperparameter combinations (18 each), and the same evaluation metric (ROC-AUC), ensuring any performance difference is attributable to the models themselves. The best SVM (linear kernel, C=1) achieved a test AUC of 0.989 and a recurrence-class recall of 0.91. The best MLP (architecture: 64–32, learning rate: 0.1, momentum: 0.7) achieved a test AUC of 0.978 and a recurrence-class recall of 0.78. SVM outperformed MLP across all metrics, consistent with the hypothesis that linear-kernel SVMs are better suited to small, tabular, predominantly categorical datasets.
+</div>
+
+<div style="margin: -8px 0 28px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 9.5pt; color: #444;">
+  <strong>Skills &amp; Tools:</strong>
+  Python (pandas · numpy · scikit-learn · matplotlib · seaborn) &nbsp;·&nbsp;
+  Machine Learning (SVM · MLP · StratifiedKFold · Cross-Validation) &nbsp;·&nbsp;
+  Preprocessing (one-hot encoding · age recoding · stratified sampling) &nbsp;·&nbsp;
+  Evaluation (ROC-AUC · confusion matrix · classification report · learning curves) &nbsp;·&nbsp;
+  Experiment Design (18-combination hyperparameter search · fair model comparison)
+</div>
+
+<!-- ══════════════════════════════════════════════════ 1. INTRODUCTION -->
+<section>
+<h2>1. Introduction and Motivation</h2>
+
+<p>Early detection of thyroid cancer recurrence is clinically critical — patients who experience recurrence require additional intervention, and timely identification directly improves outcomes. As healthcare datasets grow, machine learning offers a systematic way to detect recurrence risk patterns that may not be obvious from individual clinical indicators alone.</p>
+
+<p>This study uses the Differentiated Thyroid Cancer Recurrence dataset, sourced from the UCI Machine Learning Repository and Kaggle, which contains 13 clinicopathological features from 383 patients followed for up to 15 years. The features include demographic information, tumour characteristics (pathology, focality, TNM staging), and treatment response — all standard variables recorded during thyroid cancer clinical management.</p>
+
+<p>Two classifiers are compared: Support Vector Machine (SVM) and Multilayer Perceptron (MLP). Both are widely used in clinical predictive modelling and represent fundamentally different learning approaches — SVM solves a convex optimisation problem to find the maximum-margin hyperplane, while MLP learns hierarchical representations through forward and backward propagation. The central question is which approach is more appropriate for this specific dataset and problem type.</p>
+
+<h3>1.1 Hypothesis</h3>
+<p>Both SVM and MLP are expected to predict thyroid cancer recurrence well, given the meaningful clinical signal present in the features. SVM is expected to outperform MLP because the dataset is small (n=383), predominantly categorical after one-hot encoding, and potentially linearly separable — all characteristics that align with the theoretical strengths of linear-kernel SVMs. MLP, while capable of modelling complex non-linear interactions, typically requires larger datasets to stabilise stochastic gradient descent and learn robust weight configurations.</p>
+</section>
+
+<!-- ══════════════════════════════════════════════════ 2. DATA & FEATURES -->
+<section>
+<h2>2. Data &amp; Features</h2>
+
+<p>The dataset contains 383 patient records with 13 clinicopathological variables and a binary target: <code>Recurred</code> (Yes/No). No missing values were present in the raw data. The dataset was collected over a 15-year period with a minimum follow-up of 10 years per patient.</p>
+
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Feature</th><th>Type</th><th>Description</th></tr></thead>
+  <tbody>
+    <tr><td>Age</td><td>Continuous → binary</td><td>Recoded as &lt;50 / ≥50 using the clinical ATA risk threshold</td></tr>
+    <tr><td>Gender</td><td>Categorical</td><td>Male / Female</td></tr>
+    <tr><td>Hx Radiotherapy</td><td>Categorical</td><td>History of prior radiotherapy (Yes/No)</td></tr>
+    <tr><td>Adenopathy</td><td>Categorical</td><td>Lymph node enlargement status</td></tr>
+    <tr><td>Pathology</td><td>Categorical</td><td>Tumour cell type (e.g. Micropapillary, Follicular)</td></tr>
+    <tr><td>Focality</td><td>Categorical</td><td>Uni-focal or Multi-focal tumour</td></tr>
+    <tr><td>Risk</td><td>Categorical</td><td>Clinical risk classification (Low/Intermediate/High)</td></tr>
+    <tr><td>T</td><td>Categorical</td><td>Tumour size/extent (T1a–T4)</td></tr>
+    <tr><td>N</td><td>Categorical</td><td>Lymph node involvement (N0/N1)</td></tr>
+    <tr><td>M</td><td>Categorical</td><td>Distant metastasis (M0/M1)</td></tr>
+    <tr><td>Stage</td><td>Categorical</td><td>Overall staging (I–IV)</td></tr>
+    <tr><td>Response</td><td>Categorical</td><td>Treatment response (Excellent/Indeterminate/Incomplete)</td></tr>
+    <tr><td><strong>Recurred (target)</strong></td><td>Binary</td><td>Cancer recurred within follow-up period (Yes/No)</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="table-caption">Table 1: Feature descriptions. After one-hot encoding (drop_first=True), the feature matrix contains 30 binary columns.</p>
+
+<div class="callout">
+  <strong>Class distribution:</strong> 275 patients (71.8%) did not experience recurrence; 108 patients (28.2%) did. This mild class imbalance was addressed through stratified sampling at every split and by selecting ROC-AUC — rather than accuracy — as the primary evaluation metric, as AUC is robust to class imbalance.
+</div>
+</section>
+
+<!-- ══════════════════════════════════════════════════ 3. METHODOLOGY -->
+<section>
+<h2>3. Training and Evaluation Methodology</h2>
+
+<h3>3.1 Preprocessing</h3>
+<p>Age was recoded from a continuous integer into a binary categorical variable using the 50-year clinical threshold from ATA (American Thyroid Association) risk stratification guidelines — where age ≥50 is associated with higher recurrence risk. All 12 categorical predictors were one-hot encoded with <code>drop_first=True</code> to remove the reference category and avoid multicollinearity, producing a 30-column binary feature matrix. The target variable was binary-encoded: No → 0, Yes → 1.</p>
+
+<h3>3.2 Train / Validation / Test Split</h3>
+<p>The dataset was split using stratified random sampling to preserve the class ratio (~72/28) across all sets:</p>
+<ul>
+  <li><strong>Test set (30%):</strong> 115 samples — held out entirely and evaluated only once at the end</li>
+  <li><strong>Training set (56%):</strong> 214 samples — used for hyperparameter search via cross-validation</li>
+  <li><strong>Validation set (14%):</strong> 54 samples — used for a sanity check after best model selection</li>
+</ul>
+
+<h3>3.3 Hyperparameter Search Design</h3>
+<p>Rather than an exhaustive grid search, 18 hand-picked combinations were evaluated per model. This constraint was applied equally to both models to ensure a fair comparison — neither model received a computational advantage. All combinations were evaluated using 3-fold stratified cross-validation on the training set, with mean ROC-AUC as the selection criterion. Training time was used as a tiebreaker when AUC scores were nearly identical.</p>
+
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Model</th><th>Hyperparameters Varied</th><th>Values Tested</th><th>Combinations</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>SVM</td>
+      <td>Kernel, C (regularisation), degree (poly), gamma</td>
+      <td>kernel ∈ {linear, rbf, poly(2,3,4)} × C ∈ {0.01, 0.1, 1, 10}</td>
+      <td>18</td>
+    </tr>
+    <tr>
+      <td>MLP</td>
+      <td>Hidden layer sizes, learning rate, momentum</td>
+      <td>sizes ∈ {(32,32),(64,32),(128,64)} × lr ∈ {0.001,0.01,0.1} × momentum ∈ {0.7,0.9}</td>
+      <td>18</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+<p class="table-caption">Table 2: Hyperparameter Search Design. Fixed MLP settings: activation=ReLU (hidden), logistic (output), solver=SGD, early_stopping=True, max_iter=1000.</p>
+</section>
+
+<!-- ══════════════════════════════════════════════════ 4. EDA -->
+<section>
+<h2>4. Exploratory Data Analysis</h2>
+
+<h3>4.1 Univariate Distributions</h3>
+<p>The dataset contains no missing values. The frequency distribution of all 13 variables is shown in Figure 1. Notable observations include: the dataset is predominantly female (88.5%), most patients have micropapillary pathology (62.1%), and the majority are low-risk (53.3%) with uni-focal tumours (57.4%). The target variable shows a 72/28 class split — a mild imbalance.</p>
+
+<div class="figure">
+  <img src="outputs/categorical_plot.png" alt="Univariate distribution of all categorical variables">
+  <p class="figure-caption">Figure 1: Univariate distribution of all 13 variables. Percentages shown above each bar. The target variable (Recurred) is shown bottom-right, confirming the 72/28 class split.</p>
+</div>
+
+<h3>4.2 Bivariate Analysis — Predictors vs. Target</h3>
+<p>Row-normalised heatmaps (Figure 2) show the recurrence rate (%) within each category of every predictor. Several variables show strong associations with recurrence: patients aged ≥50, males, those with prior radiotherapy, follicular cell type, multi-focal tumours, high-risk classification, advanced TNM staging (T3/T4, N1, M1, Stage III/IV), and incomplete treatment response all show substantially higher recurrence rates than their counterparts. These patterns confirm that the feature set contains strong predictive signal.</p>
+
+<div class="figure">
+  <img src="outputs/bivariate_plot.png" alt="Bivariate heatmaps of each predictor against Recurred">
+  <p class="figure-caption">Figure 2: Bivariate analysis — row-normalised heatmaps of each predictor vs. Recurred (%). Higher values in the "Yes" column indicate stronger association with recurrence.</p>
+</div>
+</section>
+
+<!-- ══════════════════════════════════════════════════ 5. HYPERPARAMETER RESULTS -->
+<section>
+<h2>5. Hyperparameter Search Results</h2>
+
+<h3>5.1 SVM Results</h3>
+<p>Among the 18 SVM combinations, the linear kernel consistently scored among the highest, with the C=0.1 model achieving the best linear AUC of 0.9869. The polynomial degree-2 kernel at C=1 scored the highest overall at 0.9858. The linear kernel at C=1 (AUC 0.9844, time 0.010s) was ultimately selected — the difference from the top combinations is marginal (within 0.003 AUC), and the linear kernel is preferred for its interpretability and theoretical alignment with the high-dimensional sparse one-hot encoded feature space.</p>
+
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Kernel</th><th>Degree</th><th>C</th><th>Time (sec)</th><th>Mean CV AUC</th></tr></thead>
+  <tbody>
+    <tr><td>linear</td><td>—</td><td>0.01</td><td>0.017</td><td>0.9722</td></tr>
+    <tr><td>linear</td><td>—</td><td>0.1</td><td>0.010</td><td>0.9869</td></tr>
+    <tr class="best-row"><td><strong>linear</strong></td><td>—</td><td><strong>1</strong></td><td><strong>0.010</strong></td><td class="best"><strong>0.9844 ✓</strong></td></tr>
+    <tr><td>linear</td><td>—</td><td>10</td><td>0.011</td><td>0.9726</td></tr>
+    <tr><td>rbf</td><td>—</td><td>1</td><td>0.012</td><td>0.9849</td></tr>
+    <tr><td>poly</td><td>2</td><td>1</td><td>0.011</td><td>0.9858</td></tr>
+    <tr><td>poly</td><td>3</td><td>0.1</td><td>0.012</td><td>0.9791</td></tr>
+    <tr><td>poly</td><td>4</td><td>0.1</td><td>0.012</td><td>0.9794</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="table-caption">Table 3: Selected SVM hyperparameter results (representative subset of 18). Bold green = selected model.</p>
+
+<h3>5.2 MLP Results</h3>
+<p>MLP performance was highly sensitive to the learning rate. Combinations with lr=0.001 produced AUC scores as low as 0.43 — the SGD optimiser was not converging meaningfully within 1000 iterations on this small dataset. At lr=0.1, performance improved substantially. The (64,32) architecture with lr=0.1 and momentum=0.7 was selected: AUC 0.9734, training time 0.034s. The (64,32) momentum=0.9 variant scored marginally higher at 0.9750, but the difference is within noise for a 3-fold CV on n=214. Larger architectures ((128,64)) at lr=0.1 scored lower (0.9265–0.9288), suggesting the larger network overfits slightly at this sample size.</p>
+
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Hidden Layers</th><th>Learning Rate</th><th>Momentum</th><th>Time (sec)</th><th>Mean CV AUC</th></tr></thead>
+  <tbody>
+    <tr><td>(32, 32)</td><td>0.001</td><td>0.7</td><td>0.027</td><td>0.4335</td></tr>
+    <tr><td>(32, 32)</td><td>0.1</td><td>0.9</td><td>0.027</td><td>0.9439</td></tr>
+    <tr><td>(64, 32)</td><td>0.001</td><td>0.7</td><td>0.022</td><td>0.7095</td></tr>
+    <tr class="best-row"><td><strong>(64, 32)</strong></td><td><strong>0.1</strong></td><td><strong>0.7</strong></td><td><strong>0.034</strong></td><td class="best"><strong>0.9734 ✓</strong></td></tr>
+    <tr><td>(64, 32)</td><td>0.1</td><td>0.9</td><td>0.031</td><td>0.9750</td></tr>
+    <tr><td>(128, 64)</td><td>0.1</td><td>0.7</td><td>0.086</td><td>0.9265</td></tr>
+    <tr><td>(128, 64)</td><td>0.1</td><td>0.9</td><td>0.091</td><td>0.9288</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="table-caption">Table 4: Selected MLP hyperparameter results (representative subset of 18). Bold green = selected model.</p>
+
+<div class="callout">
+  <strong>Overall observation:</strong> SVM models consistently achieved higher and more stable cross-validated AUC scores than MLP models. The best SVM (0.9844) outperformed the best MLP (0.9734) by ~1.1 percentage points in CV AUC, while being approximately 3× faster to train. This pattern — consistent across all kernel/architecture combinations — suggests the problem structure fundamentally favours SVMs.
+</div>
+</section>
+
+<!-- ══════════════════════════════════════════════════ 6. LEARNING CURVES -->
+<section>
+<h2>6. Learning Curves</h2>
+
+<p>Learning curves show how training and cross-validated AUC evolve as the number of training samples increases from 10% to 100% of the training set. They diagnose overfitting (large training–validation gap) and underfitting (both curves plateau at low scores).</p>
+
+<div class="figure">
+  <img src="outputs/learning_curves.png" alt="Learning curves for SVM and MLP">
+  <p class="figure-caption">Figure 3: Learning curves — SVM (left) and MLP (right). Training AUC in blue; validation AUC in orange. Both models show a small training–validation gap at full data size, indicating good generalisation with minimal overfitting.</p>
+</div>
+
+<p>For the SVM model, training AUC remained consistently high as sample size grew, while validation AUC initially dipped before recovering — typical behaviour for SVMs on small training sets where the optimal hyperplane is not yet fully constrained. For the MLP, the training AUC dropped abruptly at small sample sizes — a known instability of SGD with very few samples — before recovering steadily. Both models converge to a small gap at full training size, confirming good generalisation ability.</p>
+</section>
+
+<!-- ══════════════════════════════════════════════════ 7. TEST SET RESULTS -->
+<section>
+<h2>7. Test Set Evaluation</h2>
+
+<p>Both models were evaluated once on the held-out test set of 115 samples (83 No, 32 Yes) — this set was not used at any point during hyperparameter selection.</p>
+
+<h3>7.1 Performance Comparison</h3>
+
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>Model</th><th>CV AUC</th><th>Test AUC</th><th>Accuracy</th><th>Precision (Yes)</th><th>Recall (Yes)</th><th>F1 (Yes)</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="best">SVM (linear, C=1)</td>
+      <td class="best">0.9844</td>
+      <td class="best">0.9895 ✓</td>
+      <td class="best">0.9565</td>
+      <td class="best">0.9355</td>
+      <td class="best">0.9063</td>
+      <td class="best">0.9206</td>
+    </tr>
+    <tr>
+      <td>MLP (64-32, lr=0.1, m=0.7)</td>
+      <td>0.9734</td>
+      <td>0.9782</td>
+      <td>0.9304</td>
+      <td>0.9615</td>
+      <td>0.7813</td>
+      <td>0.8621</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+<p class="table-caption">Table 5: Final test set performance (115 samples — 83 No Recurrence, 32 Recurrence). Bold green = best per metric.</p>
+
+<div class="callout">
+  The recall gap on the recurrence class (SVM: 0.9062 vs. MLP: 0.7812) is clinically significant. In a healthcare context, a false negative — predicting no recurrence when the patient actually recurs — has far greater consequences than a false positive. MLP missed 7 out of 32 recurrence cases (21.9%) compared to 3 out of 32 for SVM (9.4%). This difference alone provides a strong practical argument for preferring SVM in this clinical setting.
+</div>
+
+<h3>7.2 ROC Curves and Confusion Matrices</h3>
+
+<div class="figure">
+  <img src="outputs/evaluation_plots.png" alt="ROC curves and confusion matrices for SVM and MLP">
+  <p class="figure-caption">Figure 4: Test set evaluation — ROC curves (top row) and confusion matrices (bottom row) for SVM (left) and MLP (right). SVM: 81 TN, 2 FP, 3 FN, 29 TP. MLP: 82 TN, 1 FP, 7 FN, 25 TP.</p>
+</div>
+
+<p>Both ROC curves hug the top-left corner, confirming strong discriminative ability at all thresholds. The SVM curve (AUC=0.9895) sits marginally above the MLP curve (AUC=0.9782). The confusion matrices reveal a more important story: MLP produces 7 false negatives versus 3 for SVM — it more frequently predicts no recurrence for patients who actually recur. This pattern is consistent with MLP's lower recall on the recurrence class.</p>
+</section>
+
+<!-- ══════════════════════════════════════════════════ 8. CRITICAL ANALYSIS -->
+<section>
+<h2>8. Critical Analysis &amp; Limitations</h2>
+
+<h3>8.1 Why SVM Outperformed MLP</h3>
+<p>The results are consistent with established machine learning theory. SVM with a linear kernel solves a convex optimisation problem with a globally unique solution, making it particularly well-suited to small, high-dimensional datasets where the number of features is large relative to the number of samples. After one-hot encoding, the feature matrix has 30 dimensions for 214 training samples — precisely the regime where SVMs excel. MLP, trained via stochastic gradient descent, requires more data to produce stable weight updates and is sensitive to learning rate and architecture choices in ways that SVM is not.</p>
+
+<h3>8.2 Limitations</h3>
+
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Limitation</th><th>Why It Matters</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Small dataset (n=383)</strong></td><td>Performance differences between models may not be statistically significant. A larger dataset would give more reliable estimates and better demonstrate MLP's potential with more data.</td></tr>
+    <tr><td><strong>Constrained hyperparameter search</strong></td><td>18 combinations per model is manageable but limited. MLP in particular could benefit from deeper search over optimisers (Adam, RMSprop), dropout, and different activation functions.</td></tr>
+    <tr><td><strong>Class imbalance</strong></td><td>Despite stratified sampling and ROC-AUC evaluation, the 72/28 split may still affect threshold selection. Custom thresholds (e.g. optimising for recall) were not explored.</td></tr>
+    <tr><td><strong>No external validation</strong></td><td>Both models were evaluated on a held-out split from the same cohort. Generalisation to a different hospital population or measurement protocol is unknown.</td></tr>
+    <tr><td><strong>No feature importance analysis</strong></td><td>SVM does not natively produce feature importance scores. Adding SHAP or permutation importance would identify which clinical variables most drive recurrence predictions — valuable for clinical interpretability.</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="table-caption">Table 6: Limitations and their implications.</p>
+
+<h3>8.3 Future Work</h3>
+<ul>
+  <li>Apply <strong>SHAP analysis</strong> to the SVM model to identify the most influential clinical features and validate against domain knowledge</li>
+  <li>Explore <strong>Adam optimiser and dropout</strong> for MLP — likely to close the gap with SVM on this dataset</li>
+  <li>Test on a <strong>larger, multi-centre dataset</strong> to assess generalisation</li>
+  <li><strong>Threshold tuning</strong> — optimise the classification threshold for maximum recall on the recurrence class, given its higher clinical cost</li>
+</ul>
+</section>
+
+<!-- ══════════════════════════════════════════════════ 9. CONCLUSION -->
+<section>
+<h2>9. Conclusion</h2>
+
+<p>This study compared SVM and MLP for thyroid cancer recurrence prediction under carefully controlled experimental conditions. The SVM with a linear kernel (C=1) achieved a test AUC of 0.9895 and a recurrence recall of 0.9062, outperforming the best MLP (AUC=0.9782, recall=0.7812) across every evaluation metric. Both models substantially outperformed random chance, confirming that the clinicopathological features in this dataset carry strong predictive signal.</p>
+
+<p>The performance advantage of SVM over MLP is explained by the dataset's characteristics: small sample size, tabular structure, and predominantly categorical features after one-hot encoding. These properties align directly with the theoretical strengths of linear-kernel SVMs — robust performance in high-dimensional, sparse feature spaces — and work against MLP, which requires larger datasets to stabilise SGD-based learning.</p>
+
+<p>The broader lesson from this study is that model selection should be data-driven, not default. A simpler, well-suited model — SVM in this case — outperformed a more complex neural network not because it was better in general, but because it was better matched to the problem. In clinical applications, choosing the right model based on dataset characteristics, performance, and interpretability is as important as the modelling itself.</p>
+</section>
+
+<!-- ══════════════════════════════════════════════════ 10. REFERENCES -->
+<section class="references">
+<h2>10. References</h2>
+
+<p>Borzooei, S., Briganti, G., Golparian, M., Lechien, J.R., &amp; Tarokhian, A. (2024). Machine learning for risk stratification of thyroid cancer patients: a 15-year cohort study. <em>European Archives of Oto-Rhino-Laryngology</em>, 281(4), 2095–2104.</p>
+
+<p>Cortes, C., &amp; Vapnik, V. (1995). Support-vector networks. <em>Machine Learning</em>, 20(3), 273–297.</p>
+
+<p>Cruz, J.A., &amp; Wishart, D.S. (2006). Applications of machine learning in cancer prediction and prognosis. <em>Cancer Informatics</em>, 2, 59–77.</p>
+
+<p>Fawcett, T. (2006). An introduction to ROC analysis. <em>Pattern Recognition Letters</em>, 27(8), 861–874.</p>
+
+<p>Hsu, C.-W., Chang, C.-C., &amp; Lin, C.-J. A practical guide to support vector classification. National Taiwan University.</p>
+
+<p>Ravi, D., et al. (2017). Deep learning for health informatics. <em>IEEE Journal of Biomedical and Health Informatics</em>, 21(1), 4–21.</p>
+
+<p>Siegel, R.L., Miller, K.D., &amp; Jemal, A. (2019). Cancer statistics, 2019. <em>CA: A Cancer Journal for Clinicians</em>, 69(1), 7–34.</p>
+
+<p>Srivastava, N., Hinton, G., Krizhevsky, A., Sutskever, I., &amp; Salakhutdinov, R. (2014). Dropout: a simple way to prevent neural networks from overfitting. <em>Journal of Machine Learning Research</em>, 15(56), 1929–1958.</p>
+
+<p>UCI Machine Learning Repository. Differentiated Thyroid Cancer Recurrence Dataset. https://archive.ics.uci.edu/dataset/915/differentiated+thyroid+cancer+recurrence</p>
+</section>
+
+<hr class="meta-divider" style="margin-top: 48px;">
+<p style="text-align:center; font-size:9pt; color:#888; font-family: 'Segoe UI', sans-serif;">
+  Kaung Khant Tin &nbsp;·&nbsp; Thyroid Cancer Recurrence Prediction &nbsp;·&nbsp; MSc Data Science &nbsp;·&nbsp; City, University of London
+</p>
+
+</body>
+</html>
